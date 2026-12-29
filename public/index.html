@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Склад деталей: заказы</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Заказы склада</h1><div>Сегодня: <b id="today"></b> <button id="next">На день вперёд</button></div></header>
+<main>
+  <section>
+    <form id="new-order"><input name="customer" placeholder="ФИО заказчика" required maxlength="200">
+      <input name="date" type="date" required><button>Добавить заказ</button></form>
+    <div id="orders"></div>
+  </section>
+  <aside><h2>Остатки</h2><table id="goods"></table></aside>
+</main>
+<dialog id="warn"><p></p><form method="dialog"><button>Понятно</button></form></dialog>
+<script src="app.js"></script>
+</body></html>
